@@ -1,0 +1,5 @@
+/uploads/*
+/config/db.php
+*.env
+node_modules/
+*.log
